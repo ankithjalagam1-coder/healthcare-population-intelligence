@@ -1,0 +1,14 @@
+build/*
+!build/*.csv
+!build/*.json
+!build/*.twbx
+!build/*.svg
+.venv/
+__pycache__/
+*.sqlite
+*.duckdb
+*.zip
+target/
+logs/
+.env
+data/raw/
