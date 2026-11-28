@@ -3,7 +3,7 @@
 **Ankith Jalagam · Independent analytics portfolio**  
 How should a health program investigate declining activity, route coverage discrepancies and decide whether it has enough clinical follow-up to evaluate outcomes?
 
-[Open the packaged Tableau dashboard](build/Healthcare_Population_Intelligence.twbx) · [Executive case study and data lineage](FLAGSHIP_CASE_STUDY.md) · [Reproduce the analysis](REPRODUCE.md)
+[Explore the dashboard on Tableau Public](https://public.tableau.com/app/profile/ankith.jalagam6672/viz/Healthcare_Population_Intelligence_Final/StartHere) · [Download the packaged Tableau workbook](build/Healthcare_Population_Intelligence.twbx) · [Executive case study and data lineage](FLAGSHIP_CASE_STUDY.md) · [Reproduce the analysis](REPRODUCE.md)
 
 ![Member Engagement dashboard showing cohort activity and the six program and channel comparisons](screenshots/04_Member_Engagement.jpg)
 
