@@ -53,4 +53,4 @@ The engagement and coverage patterns are built into the deterministic generator 
 
 Use README.md to reproduce the engineering pipeline. From the healthcare directory, run the regression suite with python -m unittest discover -s tests -v. Reproduce the six-dashboard release with python build_stakeholder_workbook.py. The native Tableau Presentation Mode captures and the consolidated REVIEW_PACKET.md document the released views and interaction checks.
 
-**Interview attribution.** This independent, AI-assisted portfolio project uses simulated operations and a separate public synthetic clinical sample. Describe your actual healthcare BI employment and its deliverables separately. A design lesson from the project is that stable and changing denominators can answer different questions even when their rates nearly overlap.
+**Interpretation.** A fixed cohort tracks the same members over time. Window-specific cohorts include everyone with enough follow-up at each window. The two definitions answer different questions even when their activity rates nearly overlap.
