@@ -1,0 +1,37 @@
+<extract count="-1" enabled="true" units="records">
+        <connection access_mode="readonly" author-locale="en_US" class="hyper" dbname="Data/Extracts/clinical_change.hyper" default-settings="hyper" schema="Extract" sslmode="" tablename="Extract" update-time="11/27/2026 09:54:46 PM" username="tableau_internal_user">
+          <relation name="Extract" table="[Extract].[Extract]" type="table" />
+          <metadata-records>
+            <metadata-record class="column">
+              <remote-name>direction</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[direction]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>direction</remote-alias>
+              <ordinal>0</ordinal>
+              <family>clinical_change.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RUS" />
+              <object-id>[clinical_change.csv_20DA1132C3F94DA09292467420DCD642]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>patients</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[patients]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>patients</remote-alias>
+              <ordinal>1</ordinal>
+              <family>clinical_change.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clinical_change.csv_20DA1132C3F94DA09292467420DCD642]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      

@@ -1,0 +1,3 @@
+window,baselines,paired,unpaired,median_change_kg,lower,same,higher
+90-180 days,925,40,885,0.0,4,28,8
+90-365 days,925,69,856,0.0,8,49,12

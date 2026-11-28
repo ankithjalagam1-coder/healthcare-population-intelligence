@@ -1,0 +1,79 @@
+{
+  "members": 500000,
+  "events": 4508957,
+  "seed": 71,
+  "cutoff_exclusive": 360,
+  "by_age": [
+    [
+      459515,
+      381212,
+      1143086
+    ],
+    [
+      417821,
+      315520,
+      945743
+    ],
+    [
+      376246,
+      255707,
+      768043
+    ],
+    [
+      334668,
+      202658,
+      608671
+    ],
+    [
+      292610,
+      155091,
+      466104
+    ],
+    [
+      250819,
+      114487,
+      343563
+    ]
+  ],
+  "coverage": {
+    "covered": 474961,
+    "no record": 9000,
+    "outside interval": 16039
+  },
+  "tests": {
+    "cohort_totals": true,
+    "coverage_counts": true,
+    "event_count": true,
+    "member_grain": true,
+    "foreign_keys": true,
+    "bounds": true
+  },
+  "lookup_benchmark": [
+    {
+      "plan": "SCAN engagement",
+      "median_ms": 1162.5111500034109,
+      "counts": [
+        9,
+        10,
+        19,
+        11,
+        2,
+        11
+      ]
+    },
+    {
+      "plan": "SEARCH engagement USING COVERING INDEX ix_event_member_day (member_id=? AND event_day>? AND event_day<?)",
+      "median_ms": 0.0591999851167202,
+      "counts": [
+        9,
+        10,
+        19,
+        11,
+        2,
+        11
+      ]
+    }
+  ],
+  "elapsed_seconds": 97.76,
+  "database_bytes": 235032576
+}

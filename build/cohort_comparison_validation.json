@@ -1,0 +1,19 @@
+{
+  "result": "passed",
+  "source": "DuckDB dbt member_windows joined to coverage",
+  "reporting_days": [
+    270,
+    360
+  ],
+  "cohort_rules": [
+    "All mature",
+    "Six full windows",
+    "Covered at entry"
+  ],
+  "validated_cells": 36,
+  "metrics": [
+    "observed members",
+    "active members",
+    "active percent"
+  ]
+}

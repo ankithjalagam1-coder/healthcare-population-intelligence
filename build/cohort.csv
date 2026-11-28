@@ -1,0 +1,1026 @@
+program,channel,entry_period,age,coverage,mature_members,active_members,events
+Cardiometabolic,Assisted,0,0,covered,6614,5934,17745
+Cardiometabolic,Assisted,0,0,no record,122,113,317
+Cardiometabolic,Assisted,0,0,outside interval,224,205,583
+Cardiometabolic,Assisted,0,1,covered,6614,5552,16423
+Cardiometabolic,Assisted,0,1,no record,122,103,299
+Cardiometabolic,Assisted,0,1,outside interval,224,179,533
+Cardiometabolic,Assisted,0,2,covered,6614,4983,14907
+Cardiometabolic,Assisted,0,2,no record,122,99,313
+Cardiometabolic,Assisted,0,2,outside interval,224,161,497
+Cardiometabolic,Assisted,0,3,covered,6614,4442,13257
+Cardiometabolic,Assisted,0,3,no record,122,78,250
+Cardiometabolic,Assisted,0,3,outside interval,224,143,399
+Cardiometabolic,Assisted,0,4,covered,6614,3978,12005
+Cardiometabolic,Assisted,0,4,no record,122,67,208
+Cardiometabolic,Assisted,0,4,outside interval,224,131,396
+Cardiometabolic,Assisted,0,5,covered,6614,3472,10564
+Cardiometabolic,Assisted,0,5,no record,122,71,212
+Cardiometabolic,Assisted,0,5,outside interval,224,125,388
+Cardiometabolic,Assisted,1,0,covered,6615,5979,17861
+Cardiometabolic,Assisted,1,0,no record,114,107,313
+Cardiometabolic,Assisted,1,0,outside interval,210,192,595
+Cardiometabolic,Assisted,1,1,covered,6615,5434,16322
+Cardiometabolic,Assisted,1,1,no record,114,94,261
+Cardiometabolic,Assisted,1,1,outside interval,210,172,517
+Cardiometabolic,Assisted,1,2,covered,6615,4962,14989
+Cardiometabolic,Assisted,1,2,no record,114,80,253
+Cardiometabolic,Assisted,1,2,outside interval,210,160,473
+Cardiometabolic,Assisted,1,3,covered,6615,4496,13455
+Cardiometabolic,Assisted,1,3,no record,114,73,216
+Cardiometabolic,Assisted,1,3,outside interval,210,139,422
+Cardiometabolic,Assisted,1,4,covered,6615,3996,12082
+Cardiometabolic,Assisted,1,4,no record,114,64,192
+Cardiometabolic,Assisted,1,4,outside interval,210,120,330
+Cardiometabolic,Assisted,1,5,covered,6615,3466,10321
+Cardiometabolic,Assisted,1,5,no record,114,52,149
+Cardiometabolic,Assisted,1,5,outside interval,210,101,312
+Cardiometabolic,Assisted,2,0,covered,6679,6022,17862
+Cardiometabolic,Assisted,2,0,no record,123,108,330
+Cardiometabolic,Assisted,2,0,outside interval,232,212,645
+Cardiometabolic,Assisted,2,1,covered,6679,5490,16370
+Cardiometabolic,Assisted,2,1,no record,123,96,262
+Cardiometabolic,Assisted,2,1,outside interval,232,195,612
+Cardiometabolic,Assisted,2,2,covered,6679,4999,15137
+Cardiometabolic,Assisted,2,2,no record,123,95,304
+Cardiometabolic,Assisted,2,2,outside interval,232,160,489
+Cardiometabolic,Assisted,2,3,covered,6679,4506,13484
+Cardiometabolic,Assisted,2,3,no record,123,86,261
+Cardiometabolic,Assisted,2,3,outside interval,232,156,475
+Cardiometabolic,Assisted,2,4,covered,6679,4102,12307
+Cardiometabolic,Assisted,2,4,no record,123,73,225
+Cardiometabolic,Assisted,2,4,outside interval,232,142,425
+Cardiometabolic,Assisted,2,5,covered,6679,3527,10523
+Cardiometabolic,Assisted,2,5,no record,123,78,238
+Cardiometabolic,Assisted,2,5,outside interval,232,123,326
+Cardiometabolic,Assisted,3,0,covered,6410,5776,17449
+Cardiometabolic,Assisted,3,0,no record,138,119,369
+Cardiometabolic,Assisted,3,0,outside interval,231,212,669
+Cardiometabolic,Assisted,3,1,covered,6410,5321,15863
+Cardiometabolic,Assisted,3,1,no record,138,117,361
+Cardiometabolic,Assisted,3,1,outside interval,231,189,543
+Cardiometabolic,Assisted,3,2,covered,6410,4754,14409
+Cardiometabolic,Assisted,3,2,no record,138,102,311
+Cardiometabolic,Assisted,3,2,outside interval,231,163,490
+Cardiometabolic,Assisted,3,3,covered,6410,4365,13133
+Cardiometabolic,Assisted,3,3,no record,138,96,294
+Cardiometabolic,Assisted,3,3,outside interval,231,149,433
+Cardiometabolic,Assisted,3,4,covered,6410,3867,11642
+Cardiometabolic,Assisted,3,4,no record,138,82,251
+Cardiometabolic,Assisted,3,4,outside interval,231,134,410
+Cardiometabolic,Assisted,3,5,covered,6410,3364,10057
+Cardiometabolic,Assisted,3,5,no record,138,75,229
+Cardiometabolic,Assisted,3,5,outside interval,231,132,419
+Cardiometabolic,Assisted,4,0,covered,6548,5878,17620
+Cardiometabolic,Assisted,4,0,no record,149,131,410
+Cardiometabolic,Assisted,4,0,outside interval,228,202,590
+Cardiometabolic,Assisted,4,1,covered,6548,5392,16131
+Cardiometabolic,Assisted,4,1,no record,149,124,391
+Cardiometabolic,Assisted,4,1,outside interval,228,189,551
+Cardiometabolic,Assisted,4,2,covered,6548,4867,14697
+Cardiometabolic,Assisted,4,2,no record,149,122,358
+Cardiometabolic,Assisted,4,2,outside interval,228,178,524
+Cardiometabolic,Assisted,4,3,covered,6548,4393,13317
+Cardiometabolic,Assisted,4,3,no record,149,93,274
+Cardiometabolic,Assisted,4,3,outside interval,228,152,455
+Cardiometabolic,Assisted,4,4,covered,6548,3942,11967
+Cardiometabolic,Assisted,4,4,no record,149,94,272
+Cardiometabolic,Assisted,4,4,outside interval,228,130,385
+Cardiometabolic,Assisted,4,5,covered,6548,3456,10436
+Cardiometabolic,Assisted,4,5,no record,149,74,237
+Cardiometabolic,Assisted,4,5,outside interval,228,124,387
+Cardiometabolic,Assisted,5,0,covered,6742,6072,18310
+Cardiometabolic,Assisted,5,0,no record,129,112,329
+Cardiometabolic,Assisted,5,0,outside interval,211,183,570
+Cardiometabolic,Assisted,5,1,covered,6742,5609,16805
+Cardiometabolic,Assisted,5,1,no record,129,108,341
+Cardiometabolic,Assisted,5,1,outside interval,211,178,563
+Cardiometabolic,Assisted,5,2,covered,6742,5069,15153
+Cardiometabolic,Assisted,5,2,no record,129,95,290
+Cardiometabolic,Assisted,5,2,outside interval,211,153,447
+Cardiometabolic,Assisted,5,3,covered,6742,4641,13895
+Cardiometabolic,Assisted,5,3,no record,129,80,230
+Cardiometabolic,Assisted,5,3,outside interval,211,135,420
+Cardiometabolic,Assisted,5,4,covered,6742,4033,12134
+Cardiometabolic,Assisted,5,4,no record,129,74,216
+Cardiometabolic,Assisted,5,4,outside interval,211,131,394
+Cardiometabolic,Assisted,5,5,covered,6742,3505,10530
+Cardiometabolic,Assisted,5,5,no record,129,72,212
+Cardiometabolic,Assisted,5,5,outside interval,211,130,388
+Cardiometabolic,Assisted,6,0,covered,6629,5948,17714
+Cardiometabolic,Assisted,6,0,no record,139,126,382
+Cardiometabolic,Assisted,6,0,outside interval,246,213,687
+Cardiometabolic,Assisted,6,1,covered,6629,5454,16457
+Cardiometabolic,Assisted,6,1,no record,139,109,347
+Cardiometabolic,Assisted,6,1,outside interval,246,206,623
+Cardiometabolic,Assisted,6,2,covered,6629,4898,14654
+Cardiometabolic,Assisted,6,2,no record,139,107,333
+Cardiometabolic,Assisted,6,2,outside interval,246,176,509
+Cardiometabolic,Assisted,6,3,covered,6629,4518,13493
+Cardiometabolic,Assisted,6,3,no record,139,93,259
+Cardiometabolic,Assisted,6,3,outside interval,246,165,499
+Cardiometabolic,Assisted,6,4,covered,6629,3989,11996
+Cardiometabolic,Assisted,6,4,no record,139,85,247
+Cardiometabolic,Assisted,6,4,outside interval,246,149,435
+Cardiometabolic,Assisted,6,5,covered,240,113,326
+Cardiometabolic,Assisted,6,5,no record,6,2,3
+Cardiometabolic,Assisted,6,5,outside interval,10,6,18
+Cardiometabolic,Assisted,7,0,covered,6707,6066,18289
+Cardiometabolic,Assisted,7,0,no record,136,120,383
+Cardiometabolic,Assisted,7,0,outside interval,222,197,573
+Cardiometabolic,Assisted,7,1,covered,6707,5535,16671
+Cardiometabolic,Assisted,7,1,no record,136,110,311
+Cardiometabolic,Assisted,7,1,outside interval,222,187,556
+Cardiometabolic,Assisted,7,2,covered,6707,5075,15364
+Cardiometabolic,Assisted,7,2,no record,136,105,307
+Cardiometabolic,Assisted,7,2,outside interval,222,157,475
+Cardiometabolic,Assisted,7,3,covered,6707,4582,13644
+Cardiometabolic,Assisted,7,3,no record,136,90,273
+Cardiometabolic,Assisted,7,3,outside interval,222,148,445
+Cardiometabolic,Assisted,7,4,covered,202,128,412
+Cardiometabolic,Assisted,7,4,no record,5,2,4
+Cardiometabolic,Assisted,7,4,outside interval,6,4,10
+Cardiometabolic,Assisted,8,0,covered,6562,5882,17846
+Cardiometabolic,Assisted,8,0,no record,121,109,326
+Cardiometabolic,Assisted,8,0,outside interval,237,201,577
+Cardiometabolic,Assisted,8,1,covered,6562,5396,16333
+Cardiometabolic,Assisted,8,1,no record,121,109,336
+Cardiometabolic,Assisted,8,1,outside interval,237,191,575
+Cardiometabolic,Assisted,8,2,covered,6562,4979,14899
+Cardiometabolic,Assisted,8,2,no record,121,92,302
+Cardiometabolic,Assisted,8,2,outside interval,237,178,537
+Cardiometabolic,Assisted,8,3,covered,217,152,424
+Cardiometabolic,Assisted,8,3,no record,4,3,6
+Cardiometabolic,Assisted,8,3,outside interval,14,11,32
+Cardiometabolic,Assisted,9,0,covered,6482,5765,17247
+Cardiometabolic,Assisted,9,0,no record,137,118,328
+Cardiometabolic,Assisted,9,0,outside interval,212,193,589
+Cardiometabolic,Assisted,9,1,covered,6482,5341,16063
+Cardiometabolic,Assisted,9,1,no record,137,110,311
+Cardiometabolic,Assisted,9,1,outside interval,212,193,576
+Cardiometabolic,Assisted,9,2,covered,233,178,482
+Cardiometabolic,Assisted,9,2,no record,5,3,5
+Cardiometabolic,Assisted,9,2,outside interval,9,8,24
+Cardiometabolic,Assisted,10,0,covered,6695,6007,17729
+Cardiometabolic,Assisted,10,0,no record,112,97,303
+Cardiometabolic,Assisted,10,0,outside interval,198,173,506
+Cardiometabolic,Assisted,10,1,covered,247,204,665
+Cardiometabolic,Assisted,10,1,no record,2,2,6
+Cardiometabolic,Assisted,10,1,outside interval,10,8,22
+Cardiometabolic,Assisted,11,0,covered,205,187,605
+Cardiometabolic,Assisted,11,0,no record,5,5,12
+Cardiometabolic,Assisted,11,0,outside interval,8,7,28
+Cardiometabolic,Referral,0,0,covered,6529,5346,16210
+Cardiometabolic,Referral,0,0,no record,122,97,269
+Cardiometabolic,Referral,0,0,outside interval,216,171,542
+Cardiometabolic,Referral,0,1,covered,6529,4901,14570
+Cardiometabolic,Referral,0,1,no record,122,91,281
+Cardiometabolic,Referral,0,1,outside interval,216,158,472
+Cardiometabolic,Referral,0,2,covered,6529,4441,13276
+Cardiometabolic,Referral,0,2,no record,122,79,256
+Cardiometabolic,Referral,0,2,outside interval,216,142,431
+Cardiometabolic,Referral,0,3,covered,6529,3889,11648
+Cardiometabolic,Referral,0,3,no record,122,74,241
+Cardiometabolic,Referral,0,3,outside interval,216,109,329
+Cardiometabolic,Referral,0,4,covered,6529,3381,10088
+Cardiometabolic,Referral,0,4,no record,122,53,154
+Cardiometabolic,Referral,0,4,outside interval,216,125,408
+Cardiometabolic,Referral,0,5,covered,6529,2885,8701
+Cardiometabolic,Referral,0,5,no record,122,59,198
+Cardiometabolic,Referral,0,5,outside interval,216,99,309
+Cardiometabolic,Referral,1,0,covered,6665,5417,16189
+Cardiometabolic,Referral,1,0,no record,143,116,351
+Cardiometabolic,Referral,1,0,outside interval,228,195,575
+Cardiometabolic,Referral,1,1,covered,6665,4972,14852
+Cardiometabolic,Referral,1,1,no record,143,108,339
+Cardiometabolic,Referral,1,1,outside interval,228,173,551
+Cardiometabolic,Referral,1,2,covered,6665,4469,13464
+Cardiometabolic,Referral,1,2,no record,143,97,291
+Cardiometabolic,Referral,1,2,outside interval,228,159,480
+Cardiometabolic,Referral,1,3,covered,6665,3965,11939
+Cardiometabolic,Referral,1,3,no record,143,86,274
+Cardiometabolic,Referral,1,3,outside interval,228,138,433
+Cardiometabolic,Referral,1,4,covered,6665,3467,10445
+Cardiometabolic,Referral,1,4,no record,143,75,216
+Cardiometabolic,Referral,1,4,outside interval,228,128,373
+Cardiometabolic,Referral,1,5,covered,6665,2935,8724
+Cardiometabolic,Referral,1,5,no record,143,67,202
+Cardiometabolic,Referral,1,5,outside interval,228,92,253
+Cardiometabolic,Referral,2,0,covered,6629,5455,16433
+Cardiometabolic,Referral,2,0,no record,110,90,272
+Cardiometabolic,Referral,2,0,outside interval,234,198,627
+Cardiometabolic,Referral,2,1,covered,6629,4978,15091
+Cardiometabolic,Referral,2,1,no record,110,84,235
+Cardiometabolic,Referral,2,1,outside interval,234,168,511
+Cardiometabolic,Referral,2,2,covered,6629,4474,13491
+Cardiometabolic,Referral,2,2,no record,110,61,185
+Cardiometabolic,Referral,2,2,outside interval,234,147,451
+Cardiometabolic,Referral,2,3,covered,6629,3960,11901
+Cardiometabolic,Referral,2,3,no record,110,63,196
+Cardiometabolic,Referral,2,3,outside interval,234,142,445
+Cardiometabolic,Referral,2,4,covered,6629,3447,10452
+Cardiometabolic,Referral,2,4,no record,110,48,162
+Cardiometabolic,Referral,2,4,outside interval,234,124,356
+Cardiometabolic,Referral,2,5,covered,6629,2996,8981
+Cardiometabolic,Referral,2,5,no record,110,54,157
+Cardiometabolic,Referral,2,5,outside interval,234,96,271
+Cardiometabolic,Referral,3,0,covered,6614,5361,16181
+Cardiometabolic,Referral,3,0,no record,146,125,360
+Cardiometabolic,Referral,3,0,outside interval,211,171,504
+Cardiometabolic,Referral,3,1,covered,6614,4926,14716
+Cardiometabolic,Referral,3,1,no record,146,109,294
+Cardiometabolic,Referral,3,1,outside interval,211,164,490
+Cardiometabolic,Referral,3,2,covered,6614,4471,13326
+Cardiometabolic,Referral,3,2,no record,146,98,290
+Cardiometabolic,Referral,3,2,outside interval,211,141,439
+Cardiometabolic,Referral,3,3,covered,6614,3885,11897
+Cardiometabolic,Referral,3,3,no record,146,80,255
+Cardiometabolic,Referral,3,3,outside interval,211,131,416
+Cardiometabolic,Referral,3,4,covered,6614,3405,10319
+Cardiometabolic,Referral,3,4,no record,146,74,217
+Cardiometabolic,Referral,3,4,outside interval,211,117,349
+Cardiometabolic,Referral,3,5,covered,6614,2935,8627
+Cardiometabolic,Referral,3,5,no record,146,57,167
+Cardiometabolic,Referral,3,5,outside interval,211,102,305
+Cardiometabolic,Referral,4,0,covered,6614,5428,16174
+Cardiometabolic,Referral,4,0,no record,110,93,279
+Cardiometabolic,Referral,4,0,outside interval,198,153,453
+Cardiometabolic,Referral,4,1,covered,6614,4930,14635
+Cardiometabolic,Referral,4,1,no record,110,75,220
+Cardiometabolic,Referral,4,1,outside interval,198,149,464
+Cardiometabolic,Referral,4,2,covered,6614,4462,13345
+Cardiometabolic,Referral,4,2,no record,110,74,220
+Cardiometabolic,Referral,4,2,outside interval,198,132,381
+Cardiometabolic,Referral,4,3,covered,6614,3980,12002
+Cardiometabolic,Referral,4,3,no record,110,65,200
+Cardiometabolic,Referral,4,3,outside interval,198,114,336
+Cardiometabolic,Referral,4,4,covered,6614,3420,10140
+Cardiometabolic,Referral,4,4,no record,110,56,171
+Cardiometabolic,Referral,4,4,outside interval,198,105,316
+Cardiometabolic,Referral,4,5,covered,6614,2827,8493
+Cardiometabolic,Referral,4,5,no record,110,52,141
+Cardiometabolic,Referral,4,5,outside interval,198,88,257
+Cardiometabolic,Referral,5,0,covered,6485,5333,15921
+Cardiometabolic,Referral,5,0,no record,127,105,303
+Cardiometabolic,Referral,5,0,outside interval,249,207,603
+Cardiometabolic,Referral,5,1,covered,6485,4823,14413
+Cardiometabolic,Referral,5,1,no record,127,89,261
+Cardiometabolic,Referral,5,1,outside interval,249,190,559
+Cardiometabolic,Referral,5,2,covered,6485,4406,13293
+Cardiometabolic,Referral,5,2,no record,127,86,246
+Cardiometabolic,Referral,5,2,outside interval,249,160,462
+Cardiometabolic,Referral,5,3,covered,6485,3853,11605
+Cardiometabolic,Referral,5,3,no record,127,84,258
+Cardiometabolic,Referral,5,3,outside interval,249,162,529
+Cardiometabolic,Referral,5,4,covered,6485,3393,10189
+Cardiometabolic,Referral,5,4,no record,127,65,186
+Cardiometabolic,Referral,5,4,outside interval,249,125,394
+Cardiometabolic,Referral,5,5,covered,6485,2868,8692
+Cardiometabolic,Referral,5,5,no record,127,64,164
+Cardiometabolic,Referral,5,5,outside interval,249,93,290
+Cardiometabolic,Referral,6,0,covered,6695,5475,16376
+Cardiometabolic,Referral,6,0,no record,128,102,328
+Cardiometabolic,Referral,6,0,outside interval,197,161,485
+Cardiometabolic,Referral,6,1,covered,6695,4990,15081
+Cardiometabolic,Referral,6,1,no record,128,97,303
+Cardiometabolic,Referral,6,1,outside interval,197,140,444
+Cardiometabolic,Referral,6,2,covered,6695,4544,13501
+Cardiometabolic,Referral,6,2,no record,128,79,218
+Cardiometabolic,Referral,6,2,outside interval,197,141,455
+Cardiometabolic,Referral,6,3,covered,6695,3935,11742
+Cardiometabolic,Referral,6,3,no record,128,86,262
+Cardiometabolic,Referral,6,3,outside interval,197,108,338
+Cardiometabolic,Referral,6,4,covered,6695,3494,10452
+Cardiometabolic,Referral,6,4,no record,128,61,191
+Cardiometabolic,Referral,6,4,outside interval,197,104,285
+Cardiometabolic,Referral,6,5,covered,246,107,325
+Cardiometabolic,Referral,6,5,outside interval,5,2,5
+Cardiometabolic,Referral,7,0,covered,6722,5552,16638
+Cardiometabolic,Referral,7,0,no record,107,88,273
+Cardiometabolic,Referral,7,0,outside interval,224,181,527
+Cardiometabolic,Referral,7,1,covered,6722,5051,15249
+Cardiometabolic,Referral,7,1,no record,107,73,218
+Cardiometabolic,Referral,7,1,outside interval,224,166,501
+Cardiometabolic,Referral,7,2,covered,6722,4487,13379
+Cardiometabolic,Referral,7,2,no record,107,70,211
+Cardiometabolic,Referral,7,2,outside interval,224,158,464
+Cardiometabolic,Referral,7,3,covered,6722,4048,12198
+Cardiometabolic,Referral,7,3,no record,107,65,189
+Cardiometabolic,Referral,7,3,outside interval,224,117,338
+Cardiometabolic,Referral,7,4,covered,226,125,387
+Cardiometabolic,Referral,7,4,no record,3,3,9
+Cardiometabolic,Referral,7,4,outside interval,4,3,14
+Cardiometabolic,Referral,8,0,covered,6523,5371,15977
+Cardiometabolic,Referral,8,0,no record,106,81,233
+Cardiometabolic,Referral,8,0,outside interval,254,199,603
+Cardiometabolic,Referral,8,1,covered,6523,4838,14486
+Cardiometabolic,Referral,8,1,no record,106,83,236
+Cardiometabolic,Referral,8,1,outside interval,254,193,547
+Cardiometabolic,Referral,8,2,covered,6523,4257,12819
+Cardiometabolic,Referral,8,2,no record,106,76,221
+Cardiometabolic,Referral,8,2,outside interval,254,167,517
+Cardiometabolic,Referral,8,3,covered,217,137,390
+Cardiometabolic,Referral,8,3,no record,2,2,5
+Cardiometabolic,Referral,8,3,outside interval,7,5,15
+Cardiometabolic,Referral,9,0,covered,6639,5442,16201
+Cardiometabolic,Referral,9,0,no record,109,87,259
+Cardiometabolic,Referral,9,0,outside interval,204,159,465
+Cardiometabolic,Referral,9,1,covered,6639,4961,14993
+Cardiometabolic,Referral,9,1,no record,109,81,262
+Cardiometabolic,Referral,9,1,outside interval,204,148,468
+Cardiometabolic,Referral,9,2,covered,205,130,376
+Cardiometabolic,Referral,9,2,no record,5,4,12
+Cardiometabolic,Referral,9,2,outside interval,7,6,22
+Cardiometabolic,Referral,10,0,covered,6546,5420,16190
+Cardiometabolic,Referral,10,0,no record,122,103,283
+Cardiometabolic,Referral,10,0,outside interval,234,179,555
+Cardiometabolic,Referral,10,1,covered,196,146,425
+Cardiometabolic,Referral,10,1,no record,3,3,5
+Cardiometabolic,Referral,10,1,outside interval,7,7,32
+Cardiometabolic,Referral,11,0,covered,209,180,549
+Cardiometabolic,Referral,11,0,no record,4,3,14
+Cardiometabolic,Referral,11,0,outside interval,8,7,24
+Cardiometabolic,Self-service,0,0,covered,6605,5123,15388
+Cardiometabolic,Self-service,0,0,no record,131,105,316
+Cardiometabolic,Self-service,0,0,outside interval,221,172,536
+Cardiometabolic,Self-service,0,1,covered,6605,4589,13808
+Cardiometabolic,Self-service,0,1,no record,131,92,288
+Cardiometabolic,Self-service,0,1,outside interval,221,150,446
+Cardiometabolic,Self-service,0,2,covered,6605,4102,12486
+Cardiometabolic,Self-service,0,2,no record,131,71,226
+Cardiometabolic,Self-service,0,2,outside interval,221,135,417
+Cardiometabolic,Self-service,0,3,covered,6605,3659,10976
+Cardiometabolic,Self-service,0,3,no record,131,75,218
+Cardiometabolic,Self-service,0,3,outside interval,221,120,366
+Cardiometabolic,Self-service,0,4,covered,6605,3079,9237
+Cardiometabolic,Self-service,0,4,no record,131,73,225
+Cardiometabolic,Self-service,0,4,outside interval,221,100,311
+Cardiometabolic,Self-service,0,5,covered,6605,2632,7906
+Cardiometabolic,Self-service,0,5,no record,131,48,140
+Cardiometabolic,Self-service,0,5,outside interval,221,83,266
+Cardiometabolic,Self-service,1,0,covered,6548,4952,14755
+Cardiometabolic,Self-service,1,0,no record,136,108,346
+Cardiometabolic,Self-service,1,0,outside interval,228,180,550
+Cardiometabolic,Self-service,1,1,covered,6548,4514,13412
+Cardiometabolic,Self-service,1,1,no record,136,81,247
+Cardiometabolic,Self-service,1,1,outside interval,228,159,479
+Cardiometabolic,Self-service,1,2,covered,6548,4076,12322
+Cardiometabolic,Self-service,1,2,no record,136,82,229
+Cardiometabolic,Self-service,1,2,outside interval,228,140,433
+Cardiometabolic,Self-service,1,3,covered,6548,3560,10769
+Cardiometabolic,Self-service,1,3,no record,136,67,210
+Cardiometabolic,Self-service,1,3,outside interval,228,121,359
+Cardiometabolic,Self-service,1,4,covered,6548,3009,8911
+Cardiometabolic,Self-service,1,4,no record,136,69,203
+Cardiometabolic,Self-service,1,4,outside interval,228,99,278
+Cardiometabolic,Self-service,1,5,covered,6548,2637,7802
+Cardiometabolic,Self-service,1,5,no record,136,55,175
+Cardiometabolic,Self-service,1,5,outside interval,228,80,253
+Cardiometabolic,Self-service,2,0,covered,6774,5198,15566
+Cardiometabolic,Self-service,2,0,no record,131,97,281
+Cardiometabolic,Self-service,2,0,outside interval,243,179,551
+Cardiometabolic,Self-service,2,1,covered,6774,4722,14192
+Cardiometabolic,Self-service,2,1,no record,131,93,280
+Cardiometabolic,Self-service,2,1,outside interval,243,173,525
+Cardiometabolic,Self-service,2,2,covered,6774,4228,12435
+Cardiometabolic,Self-service,2,2,no record,131,76,234
+Cardiometabolic,Self-service,2,2,outside interval,243,143,403
+Cardiometabolic,Self-service,2,3,covered,6774,3666,10940
+Cardiometabolic,Self-service,2,3,no record,131,69,203
+Cardiometabolic,Self-service,2,3,outside interval,243,130,410
+Cardiometabolic,Self-service,2,4,covered,6774,3223,9520
+Cardiometabolic,Self-service,2,4,no record,131,65,186
+Cardiometabolic,Self-service,2,4,outside interval,243,109,338
+Cardiometabolic,Self-service,2,5,covered,6774,2691,8147
+Cardiometabolic,Self-service,2,5,no record,131,60,158
+Cardiometabolic,Self-service,2,5,outside interval,243,87,249
+Cardiometabolic,Self-service,3,0,covered,6560,5060,15305
+Cardiometabolic,Self-service,3,0,no record,136,110,356
+Cardiometabolic,Self-service,3,0,outside interval,211,155,478
+Cardiometabolic,Self-service,3,1,covered,6560,4547,13371
+Cardiometabolic,Self-service,3,1,no record,136,98,311
+Cardiometabolic,Self-service,3,1,outside interval,211,136,412
+Cardiometabolic,Self-service,3,2,covered,6560,4080,12428
+Cardiometabolic,Self-service,3,2,no record,136,89,260
+Cardiometabolic,Self-service,3,2,outside interval,211,121,359
+Cardiometabolic,Self-service,3,3,covered,6560,3554,10709
+Cardiometabolic,Self-service,3,3,no record,136,72,220
+Cardiometabolic,Self-service,3,3,outside interval,211,118,359
+Cardiometabolic,Self-service,3,4,covered,6560,3152,9458
+Cardiometabolic,Self-service,3,4,no record,136,69,206
+Cardiometabolic,Self-service,3,4,outside interval,211,101,302
+Cardiometabolic,Self-service,3,5,covered,6560,2543,7650
+Cardiometabolic,Self-service,3,5,no record,136,46,144
+Cardiometabolic,Self-service,3,5,outside interval,211,86,276
+Cardiometabolic,Self-service,4,0,covered,6539,5056,15297
+Cardiometabolic,Self-service,4,0,no record,127,93,257
+Cardiometabolic,Self-service,4,0,outside interval,214,171,542
+Cardiometabolic,Self-service,4,1,covered,6539,4638,13917
+Cardiometabolic,Self-service,4,1,no record,127,89,238
+Cardiometabolic,Self-service,4,1,outside interval,214,140,422
+Cardiometabolic,Self-service,4,2,covered,6539,4050,12176
+Cardiometabolic,Self-service,4,2,no record,127,83,253
+Cardiometabolic,Self-service,4,2,outside interval,214,143,438
+Cardiometabolic,Self-service,4,3,covered,6539,3487,10468
+Cardiometabolic,Self-service,4,3,no record,127,69,192
+Cardiometabolic,Self-service,4,3,outside interval,214,130,392
+Cardiometabolic,Self-service,4,4,covered,6539,3083,9223
+Cardiometabolic,Self-service,4,4,no record,127,59,204
+Cardiometabolic,Self-service,4,4,outside interval,214,115,340
+Cardiometabolic,Self-service,4,5,covered,6539,2633,7941
+Cardiometabolic,Self-service,4,5,no record,127,47,141
+Cardiometabolic,Self-service,4,5,outside interval,214,90,275
+Cardiometabolic,Self-service,5,0,covered,6581,5040,15247
+Cardiometabolic,Self-service,5,0,no record,135,102,297
+Cardiometabolic,Self-service,5,0,outside interval,228,186,535
+Cardiometabolic,Self-service,5,1,covered,6581,4660,14040
+Cardiometabolic,Self-service,5,1,no record,135,96,274
+Cardiometabolic,Self-service,5,1,outside interval,228,158,486
+Cardiometabolic,Self-service,5,2,covered,6581,4072,12196
+Cardiometabolic,Self-service,5,2,no record,135,74,215
+Cardiometabolic,Self-service,5,2,outside interval,228,136,414
+Cardiometabolic,Self-service,5,3,covered,6581,3629,10985
+Cardiometabolic,Self-service,5,3,no record,135,73,222
+Cardiometabolic,Self-service,5,3,outside interval,228,119,368
+Cardiometabolic,Self-service,5,4,covered,6581,3056,9280
+Cardiometabolic,Self-service,5,4,no record,135,67,208
+Cardiometabolic,Self-service,5,4,outside interval,228,99,316
+Cardiometabolic,Self-service,5,5,covered,6581,2574,7680
+Cardiometabolic,Self-service,5,5,no record,135,49,150
+Cardiometabolic,Self-service,5,5,outside interval,228,88,259
+Cardiometabolic,Self-service,6,0,covered,6579,5130,15300
+Cardiometabolic,Self-service,6,0,no record,130,99,269
+Cardiometabolic,Self-service,6,0,outside interval,208,162,463
+Cardiometabolic,Self-service,6,1,covered,6579,4548,13637
+Cardiometabolic,Self-service,6,1,no record,130,95,302
+Cardiometabolic,Self-service,6,1,outside interval,208,143,426
+Cardiometabolic,Self-service,6,2,covered,6579,4062,12126
+Cardiometabolic,Self-service,6,2,no record,130,79,259
+Cardiometabolic,Self-service,6,2,outside interval,208,130,402
+Cardiometabolic,Self-service,6,3,covered,6579,3680,11215
+Cardiometabolic,Self-service,6,3,no record,130,69,190
+Cardiometabolic,Self-service,6,3,outside interval,208,110,341
+Cardiometabolic,Self-service,6,4,covered,6579,3031,9019
+Cardiometabolic,Self-service,6,4,no record,130,57,168
+Cardiometabolic,Self-service,6,4,outside interval,208,100,287
+Cardiometabolic,Self-service,6,5,covered,203,70,213
+Cardiometabolic,Self-service,6,5,no record,3,2,8
+Cardiometabolic,Self-service,6,5,outside interval,7,2,4
+Cardiometabolic,Self-service,7,0,covered,6636,5191,15393
+Cardiometabolic,Self-service,7,0,no record,134,102,306
+Cardiometabolic,Self-service,7,0,outside interval,223,173,493
+Cardiometabolic,Self-service,7,1,covered,6636,4555,13744
+Cardiometabolic,Self-service,7,1,no record,134,96,309
+Cardiometabolic,Self-service,7,1,outside interval,223,168,488
+Cardiometabolic,Self-service,7,2,covered,6636,4089,12311
+Cardiometabolic,Self-service,7,2,no record,134,73,231
+Cardiometabolic,Self-service,7,2,outside interval,223,139,379
+Cardiometabolic,Self-service,7,3,covered,6636,3627,10976
+Cardiometabolic,Self-service,7,3,no record,134,79,230
+Cardiometabolic,Self-service,7,3,outside interval,223,127,421
+Cardiometabolic,Self-service,7,4,covered,219,104,319
+Cardiometabolic,Self-service,7,4,no record,1,0,0
+Cardiometabolic,Self-service,7,4,outside interval,10,4,17
+Cardiometabolic,Self-service,8,0,covered,6546,5038,15136
+Cardiometabolic,Self-service,8,0,no record,119,89,268
+Cardiometabolic,Self-service,8,0,outside interval,223,166,530
+Cardiometabolic,Self-service,8,1,covered,6546,4543,13609
+Cardiometabolic,Self-service,8,1,no record,119,85,245
+Cardiometabolic,Self-service,8,1,outside interval,223,144,406
+Cardiometabolic,Self-service,8,2,covered,6546,4080,12195
+Cardiometabolic,Self-service,8,2,no record,119,75,226
+Cardiometabolic,Self-service,8,2,outside interval,223,129,386
+Cardiometabolic,Self-service,8,3,covered,201,104,298
+Cardiometabolic,Self-service,8,3,no record,5,4,7
+Cardiometabolic,Self-service,8,3,outside interval,4,4,14
+Cardiometabolic,Self-service,9,0,covered,6675,5131,15445
+Cardiometabolic,Self-service,9,0,no record,130,101,310
+Cardiometabolic,Self-service,9,0,outside interval,209,158,464
+Cardiometabolic,Self-service,9,1,covered,6675,4608,13899
+Cardiometabolic,Self-service,9,1,no record,130,90,260
+Cardiometabolic,Self-service,9,1,outside interval,209,154,457
+Cardiometabolic,Self-service,9,2,covered,233,150,415
+Cardiometabolic,Self-service,9,2,no record,3,1,3
+Cardiometabolic,Self-service,9,2,outside interval,8,4,12
+Cardiometabolic,Self-service,10,0,covered,6360,4938,14721
+Cardiometabolic,Self-service,10,0,no record,138,104,309
+Cardiometabolic,Self-service,10,0,outside interval,203,153,472
+Cardiometabolic,Self-service,10,1,covered,201,153,441
+Cardiometabolic,Self-service,10,1,no record,4,2,7
+Cardiometabolic,Self-service,10,1,outside interval,7,3,6
+Cardiometabolic,Self-service,11,0,covered,207,175,511
+Cardiometabolic,Self-service,11,0,no record,3,2,8
+Cardiometabolic,Self-service,11,0,outside interval,5,4,12
+Lifestyle,Assisted,0,0,covered,6612,5953,17895
+Lifestyle,Assisted,0,0,no record,144,128,378
+Lifestyle,Assisted,0,0,outside interval,246,220,685
+Lifestyle,Assisted,0,1,covered,6612,5448,16442
+Lifestyle,Assisted,0,1,no record,144,118,366
+Lifestyle,Assisted,0,1,outside interval,246,205,618
+Lifestyle,Assisted,0,2,covered,6612,4955,15044
+Lifestyle,Assisted,0,2,no record,144,112,336
+Lifestyle,Assisted,0,2,outside interval,246,179,519
+Lifestyle,Assisted,0,3,covered,6612,4394,12977
+Lifestyle,Assisted,0,3,no record,144,101,303
+Lifestyle,Assisted,0,3,outside interval,246,166,499
+Lifestyle,Assisted,0,4,covered,6612,4004,12047
+Lifestyle,Assisted,0,4,no record,144,80,246
+Lifestyle,Assisted,0,4,outside interval,246,155,459
+Lifestyle,Assisted,0,5,covered,6612,3526,10505
+Lifestyle,Assisted,0,5,no record,144,72,236
+Lifestyle,Assisted,0,5,outside interval,246,119,332
+Lifestyle,Assisted,1,0,covered,6413,5788,17363
+Lifestyle,Assisted,1,0,no record,109,94,300
+Lifestyle,Assisted,1,0,outside interval,234,214,655
+Lifestyle,Assisted,1,1,covered,6413,5267,15650
+Lifestyle,Assisted,1,1,no record,109,93,278
+Lifestyle,Assisted,1,1,outside interval,234,197,615
+Lifestyle,Assisted,1,2,covered,6413,4854,14728
+Lifestyle,Assisted,1,2,no record,109,83,252
+Lifestyle,Assisted,1,2,outside interval,234,185,535
+Lifestyle,Assisted,1,3,covered,6413,4310,12864
+Lifestyle,Assisted,1,3,no record,109,74,223
+Lifestyle,Assisted,1,3,outside interval,234,161,497
+Lifestyle,Assisted,1,4,covered,6413,3853,11634
+Lifestyle,Assisted,1,4,no record,109,65,189
+Lifestyle,Assisted,1,4,outside interval,234,136,397
+Lifestyle,Assisted,1,5,covered,6413,3382,10243
+Lifestyle,Assisted,1,5,no record,109,51,153
+Lifestyle,Assisted,1,5,outside interval,234,125,368
+Lifestyle,Assisted,2,0,covered,6368,5756,17121
+Lifestyle,Assisted,2,0,no record,146,126,390
+Lifestyle,Assisted,2,0,outside interval,223,201,586
+Lifestyle,Assisted,2,1,covered,6368,5184,15510
+Lifestyle,Assisted,2,1,no record,146,122,347
+Lifestyle,Assisted,2,1,outside interval,223,181,557
+Lifestyle,Assisted,2,2,covered,6368,4731,14150
+Lifestyle,Assisted,2,2,no record,146,108,329
+Lifestyle,Assisted,2,2,outside interval,223,171,512
+Lifestyle,Assisted,2,3,covered,6368,4285,12911
+Lifestyle,Assisted,2,3,no record,146,99,314
+Lifestyle,Assisted,2,3,outside interval,223,154,447
+Lifestyle,Assisted,2,4,covered,6368,3863,11709
+Lifestyle,Assisted,2,4,no record,146,92,281
+Lifestyle,Assisted,2,4,outside interval,223,132,391
+Lifestyle,Assisted,2,5,covered,6368,3371,10162
+Lifestyle,Assisted,2,5,no record,146,83,221
+Lifestyle,Assisted,2,5,outside interval,223,136,402
+Lifestyle,Assisted,3,0,covered,6624,5983,18054
+Lifestyle,Assisted,3,0,no record,108,97,282
+Lifestyle,Assisted,3,0,outside interval,205,190,571
+Lifestyle,Assisted,3,1,covered,6624,5515,16579
+Lifestyle,Assisted,3,1,no record,108,93,283
+Lifestyle,Assisted,3,1,outside interval,205,162,465
+Lifestyle,Assisted,3,2,covered,6624,5025,15236
+Lifestyle,Assisted,3,2,no record,108,86,268
+Lifestyle,Assisted,3,2,outside interval,205,155,456
+Lifestyle,Assisted,3,3,covered,6624,4545,13698
+Lifestyle,Assisted,3,3,no record,108,72,216
+Lifestyle,Assisted,3,3,outside interval,205,134,408
+Lifestyle,Assisted,3,4,covered,6624,3911,11682
+Lifestyle,Assisted,3,4,no record,108,68,220
+Lifestyle,Assisted,3,4,outside interval,205,124,366
+Lifestyle,Assisted,3,5,covered,6624,3527,10603
+Lifestyle,Assisted,3,5,no record,108,49,138
+Lifestyle,Assisted,3,5,outside interval,205,116,349
+Lifestyle,Assisted,4,0,covered,6599,5924,17623
+Lifestyle,Assisted,4,0,no record,116,101,292
+Lifestyle,Assisted,4,0,outside interval,217,188,554
+Lifestyle,Assisted,4,1,covered,6599,5436,16130
+Lifestyle,Assisted,4,1,no record,116,96,308
+Lifestyle,Assisted,4,1,outside interval,217,185,588
+Lifestyle,Assisted,4,2,covered,6599,4971,14851
+Lifestyle,Assisted,4,2,no record,116,93,252
+Lifestyle,Assisted,4,2,outside interval,217,180,527
+Lifestyle,Assisted,4,3,covered,6599,4491,13454
+Lifestyle,Assisted,4,3,no record,116,73,232
+Lifestyle,Assisted,4,3,outside interval,217,157,458
+Lifestyle,Assisted,4,4,covered,6599,3910,11779
+Lifestyle,Assisted,4,4,no record,116,68,173
+Lifestyle,Assisted,4,4,outside interval,217,132,402
+Lifestyle,Assisted,4,5,covered,6599,3497,10433
+Lifestyle,Assisted,4,5,no record,116,62,195
+Lifestyle,Assisted,4,5,outside interval,217,106,306
+Lifestyle,Assisted,5,0,covered,6600,5961,17752
+Lifestyle,Assisted,5,0,no record,143,134,421
+Lifestyle,Assisted,5,0,outside interval,224,196,538
+Lifestyle,Assisted,5,1,covered,6600,5417,16331
+Lifestyle,Assisted,5,1,no record,143,121,347
+Lifestyle,Assisted,5,1,outside interval,224,190,552
+Lifestyle,Assisted,5,2,covered,6600,4972,15092
+Lifestyle,Assisted,5,2,no record,143,115,354
+Lifestyle,Assisted,5,2,outside interval,224,175,522
+Lifestyle,Assisted,5,3,covered,6600,4480,13485
+Lifestyle,Assisted,5,3,no record,143,104,341
+Lifestyle,Assisted,5,3,outside interval,224,143,437
+Lifestyle,Assisted,5,4,covered,6600,3933,11644
+Lifestyle,Assisted,5,4,no record,143,87,274
+Lifestyle,Assisted,5,4,outside interval,224,139,412
+Lifestyle,Assisted,5,5,covered,6600,3480,10425
+Lifestyle,Assisted,5,5,no record,143,79,247
+Lifestyle,Assisted,5,5,outside interval,224,128,388
+Lifestyle,Assisted,6,0,covered,6670,5961,17688
+Lifestyle,Assisted,6,0,no record,107,99,301
+Lifestyle,Assisted,6,0,outside interval,218,188,526
+Lifestyle,Assisted,6,1,covered,6670,5503,16690
+Lifestyle,Assisted,6,1,no record,107,87,262
+Lifestyle,Assisted,6,1,outside interval,218,184,557
+Lifestyle,Assisted,6,2,covered,6670,4985,14910
+Lifestyle,Assisted,6,2,no record,107,78,221
+Lifestyle,Assisted,6,2,outside interval,218,153,420
+Lifestyle,Assisted,6,3,covered,6670,4525,13636
+Lifestyle,Assisted,6,3,no record,107,72,216
+Lifestyle,Assisted,6,3,outside interval,218,149,462
+Lifestyle,Assisted,6,4,covered,6670,3977,11966
+Lifestyle,Assisted,6,4,no record,107,62,178
+Lifestyle,Assisted,6,4,outside interval,218,129,391
+Lifestyle,Assisted,6,5,covered,222,111,341
+Lifestyle,Assisted,6,5,no record,6,4,14
+Lifestyle,Assisted,6,5,outside interval,7,5,13
+Lifestyle,Assisted,7,0,covered,6729,6072,18091
+Lifestyle,Assisted,7,0,no record,119,107,319
+Lifestyle,Assisted,7,0,outside interval,220,192,560
+Lifestyle,Assisted,7,1,covered,6729,5607,16609
+Lifestyle,Assisted,7,1,no record,119,95,286
+Lifestyle,Assisted,7,1,outside interval,220,190,552
+Lifestyle,Assisted,7,2,covered,6729,5043,15127
+Lifestyle,Assisted,7,2,no record,119,83,239
+Lifestyle,Assisted,7,2,outside interval,220,159,477
+Lifestyle,Assisted,7,3,covered,6729,4483,13365
+Lifestyle,Assisted,7,3,no record,119,79,229
+Lifestyle,Assisted,7,3,outside interval,220,147,432
+Lifestyle,Assisted,7,4,covered,229,139,403
+Lifestyle,Assisted,7,4,no record,6,3,7
+Lifestyle,Assisted,7,4,outside interval,10,4,13
+Lifestyle,Assisted,8,0,covered,6672,6005,17926
+Lifestyle,Assisted,8,0,no record,115,104,311
+Lifestyle,Assisted,8,0,outside interval,212,196,607
+Lifestyle,Assisted,8,1,covered,6672,5511,16614
+Lifestyle,Assisted,8,1,no record,115,94,268
+Lifestyle,Assisted,8,1,outside interval,212,174,519
+Lifestyle,Assisted,8,2,covered,6672,4953,14834
+Lifestyle,Assisted,8,2,no record,115,95,266
+Lifestyle,Assisted,8,2,outside interval,212,159,497
+Lifestyle,Assisted,8,3,covered,217,145,434
+Lifestyle,Assisted,8,3,no record,3,1,4
+Lifestyle,Assisted,8,3,outside interval,6,4,13
+Lifestyle,Assisted,9,0,covered,6490,5844,17472
+Lifestyle,Assisted,9,0,no record,122,112,331
+Lifestyle,Assisted,9,0,outside interval,212,196,603
+Lifestyle,Assisted,9,1,covered,6490,5368,15964
+Lifestyle,Assisted,9,1,no record,122,99,304
+Lifestyle,Assisted,9,1,outside interval,212,168,518
+Lifestyle,Assisted,9,2,covered,225,169,531
+Lifestyle,Assisted,9,2,no record,4,2,9
+Lifestyle,Assisted,9,2,outside interval,8,7,25
+Lifestyle,Assisted,10,0,covered,6789,6115,18221
+Lifestyle,Assisted,10,0,no record,105,90,239
+Lifestyle,Assisted,10,0,outside interval,247,227,680
+Lifestyle,Assisted,10,1,covered,229,184,572
+Lifestyle,Assisted,10,1,no record,3,2,4
+Lifestyle,Assisted,10,1,outside interval,6,6,17
+Lifestyle,Assisted,11,0,covered,219,199,594
+Lifestyle,Assisted,11,0,no record,7,7,24
+Lifestyle,Assisted,11,0,outside interval,8,8,25
+Lifestyle,Referral,0,0,covered,6659,5510,16535
+Lifestyle,Referral,0,0,no record,117,96,302
+Lifestyle,Referral,0,0,outside interval,238,191,594
+Lifestyle,Referral,0,1,covered,6659,4894,14649
+Lifestyle,Referral,0,1,no record,117,90,271
+Lifestyle,Referral,0,1,outside interval,238,178,518
+Lifestyle,Referral,0,2,covered,6659,4520,13546
+Lifestyle,Referral,0,2,no record,117,80,255
+Lifestyle,Referral,0,2,outside interval,238,168,531
+Lifestyle,Referral,0,3,covered,6659,3991,12003
+Lifestyle,Referral,0,3,no record,117,88,272
+Lifestyle,Referral,0,3,outside interval,238,154,460
+Lifestyle,Referral,0,4,covered,6659,3572,10884
+Lifestyle,Referral,0,4,no record,117,70,224
+Lifestyle,Referral,0,4,outside interval,238,133,401
+Lifestyle,Referral,0,5,covered,6659,3010,9067
+Lifestyle,Referral,0,5,no record,117,53,146
+Lifestyle,Referral,0,5,outside interval,238,107,332
+Lifestyle,Referral,1,0,covered,6506,5331,15952
+Lifestyle,Referral,1,0,no record,110,87,252
+Lifestyle,Referral,1,0,outside interval,223,173,542
+Lifestyle,Referral,1,1,covered,6506,4886,14674
+Lifestyle,Referral,1,1,no record,110,85,257
+Lifestyle,Referral,1,1,outside interval,223,165,455
+Lifestyle,Referral,1,2,covered,6506,4305,13031
+Lifestyle,Referral,1,2,no record,110,78,240
+Lifestyle,Referral,1,2,outside interval,223,150,435
+Lifestyle,Referral,1,3,covered,6506,3859,11627
+Lifestyle,Referral,1,3,no record,110,64,199
+Lifestyle,Referral,1,3,outside interval,223,138,402
+Lifestyle,Referral,1,4,covered,6506,3302,9851
+Lifestyle,Referral,1,4,no record,110,61,182
+Lifestyle,Referral,1,4,outside interval,223,107,302
+Lifestyle,Referral,1,5,covered,6506,2911,8771
+Lifestyle,Referral,1,5,no record,110,46,138
+Lifestyle,Referral,1,5,outside interval,223,104,272
+Lifestyle,Referral,2,0,covered,6566,5326,16113
+Lifestyle,Referral,2,0,no record,138,117,345
+Lifestyle,Referral,2,0,outside interval,226,184,556
+Lifestyle,Referral,2,1,covered,6566,4847,14590
+Lifestyle,Referral,2,1,no record,138,100,296
+Lifestyle,Referral,2,1,outside interval,226,165,476
+Lifestyle,Referral,2,2,covered,6566,4398,13086
+Lifestyle,Referral,2,2,no record,138,94,276
+Lifestyle,Referral,2,2,outside interval,226,162,510
+Lifestyle,Referral,2,3,covered,6566,3859,11631
+Lifestyle,Referral,2,3,no record,138,84,266
+Lifestyle,Referral,2,3,outside interval,226,146,428
+Lifestyle,Referral,2,4,covered,6566,3457,10368
+Lifestyle,Referral,2,4,no record,138,80,229
+Lifestyle,Referral,2,4,outside interval,226,119,371
+Lifestyle,Referral,2,5,covered,6566,2926,8777
+Lifestyle,Referral,2,5,no record,138,61,184
+Lifestyle,Referral,2,5,outside interval,226,102,333
+Lifestyle,Referral,3,0,covered,6498,5376,16307
+Lifestyle,Referral,3,0,no record,125,97,292
+Lifestyle,Referral,3,0,outside interval,206,165,486
+Lifestyle,Referral,3,1,covered,6498,4883,14602
+Lifestyle,Referral,3,1,no record,125,99,323
+Lifestyle,Referral,3,1,outside interval,206,155,436
+Lifestyle,Referral,3,2,covered,6498,4374,13267
+Lifestyle,Referral,3,2,no record,125,86,255
+Lifestyle,Referral,3,2,outside interval,206,144,419
+Lifestyle,Referral,3,3,covered,6498,3821,11590
+Lifestyle,Referral,3,3,no record,125,73,213
+Lifestyle,Referral,3,3,outside interval,206,129,395
+Lifestyle,Referral,3,4,covered,6498,3371,10152
+Lifestyle,Referral,3,4,no record,125,67,202
+Lifestyle,Referral,3,4,outside interval,206,102,299
+Lifestyle,Referral,3,5,covered,6498,2969,8850
+Lifestyle,Referral,3,5,no record,125,72,200
+Lifestyle,Referral,3,5,outside interval,206,84,250
+Lifestyle,Referral,4,0,covered,6538,5374,16165
+Lifestyle,Referral,4,0,no record,128,93,274
+Lifestyle,Referral,4,0,outside interval,220,184,564
+Lifestyle,Referral,4,1,covered,6538,4864,14484
+Lifestyle,Referral,4,1,no record,128,95,269
+Lifestyle,Referral,4,1,outside interval,220,175,529
+Lifestyle,Referral,4,2,covered,6538,4384,13068
+Lifestyle,Referral,4,2,no record,128,85,262
+Lifestyle,Referral,4,2,outside interval,220,147,440
+Lifestyle,Referral,4,3,covered,6538,3855,11495
+Lifestyle,Referral,4,3,no record,128,75,221
+Lifestyle,Referral,4,3,outside interval,220,118,374
+Lifestyle,Referral,4,4,covered,6538,3358,10280
+Lifestyle,Referral,4,4,no record,128,61,188
+Lifestyle,Referral,4,4,outside interval,220,114,321
+Lifestyle,Referral,4,5,covered,6538,2995,9042
+Lifestyle,Referral,4,5,no record,128,63,184
+Lifestyle,Referral,4,5,outside interval,220,96,275
+Lifestyle,Referral,5,0,covered,6594,5385,16164
+Lifestyle,Referral,5,0,no record,156,119,362
+Lifestyle,Referral,5,0,outside interval,211,165,492
+Lifestyle,Referral,5,1,covered,6594,4858,14569
+Lifestyle,Referral,5,1,no record,156,117,352
+Lifestyle,Referral,5,1,outside interval,211,154,467
+Lifestyle,Referral,5,2,covered,6594,4430,13286
+Lifestyle,Referral,5,2,no record,156,105,312
+Lifestyle,Referral,5,2,outside interval,211,136,417
+Lifestyle,Referral,5,3,covered,6594,3935,11751
+Lifestyle,Referral,5,3,no record,156,88,252
+Lifestyle,Referral,5,3,outside interval,211,126,389
+Lifestyle,Referral,5,4,covered,6594,3366,10159
+Lifestyle,Referral,5,4,no record,156,84,256
+Lifestyle,Referral,5,4,outside interval,211,111,338
+Lifestyle,Referral,5,5,covered,6594,2962,8892
+Lifestyle,Referral,5,5,no record,156,76,225
+Lifestyle,Referral,5,5,outside interval,211,104,335
+Lifestyle,Referral,6,0,covered,6616,5398,16153
+Lifestyle,Referral,6,0,no record,131,99,286
+Lifestyle,Referral,6,0,outside interval,212,170,520
+Lifestyle,Referral,6,1,covered,6616,4952,14950
+Lifestyle,Referral,6,1,no record,131,100,323
+Lifestyle,Referral,6,1,outside interval,212,152,444
+Lifestyle,Referral,6,2,covered,6616,4375,13241
+Lifestyle,Referral,6,2,no record,131,86,262
+Lifestyle,Referral,6,2,outside interval,212,139,385
+Lifestyle,Referral,6,3,covered,6616,3949,11960
+Lifestyle,Referral,6,3,no record,131,77,212
+Lifestyle,Referral,6,3,outside interval,212,130,383
+Lifestyle,Referral,6,4,covered,6616,3355,10165
+Lifestyle,Referral,6,4,no record,131,65,192
+Lifestyle,Referral,6,4,outside interval,212,119,354
+Lifestyle,Referral,6,5,covered,193,83,267
+Lifestyle,Referral,6,5,no record,3,2,5
+Lifestyle,Referral,6,5,outside interval,4,3,7
+Lifestyle,Referral,7,0,covered,6594,5382,16255
+Lifestyle,Referral,7,0,no record,118,93,256
+Lifestyle,Referral,7,0,outside interval,230,188,551
+Lifestyle,Referral,7,1,covered,6594,4943,14888
+Lifestyle,Referral,7,1,no record,118,89,256
+Lifestyle,Referral,7,1,outside interval,230,173,487
+Lifestyle,Referral,7,2,covered,6594,4393,13096
+Lifestyle,Referral,7,2,no record,118,84,227
+Lifestyle,Referral,7,2,outside interval,230,160,465
+Lifestyle,Referral,7,3,covered,6594,3960,11768
+Lifestyle,Referral,7,3,no record,118,71,201
+Lifestyle,Referral,7,3,outside interval,230,135,407
+Lifestyle,Referral,7,4,covered,233,116,352
+Lifestyle,Referral,7,4,no record,3,0,0
+Lifestyle,Referral,7,4,outside interval,10,6,20
+Lifestyle,Referral,8,0,covered,6568,5408,16200
+Lifestyle,Referral,8,0,no record,120,93,262
+Lifestyle,Referral,8,0,outside interval,206,165,480
+Lifestyle,Referral,8,1,covered,6568,4928,14588
+Lifestyle,Referral,8,1,no record,120,90,287
+Lifestyle,Referral,8,1,outside interval,206,161,499
+Lifestyle,Referral,8,2,covered,6568,4398,13010
+Lifestyle,Referral,8,2,no record,120,75,219
+Lifestyle,Referral,8,2,outside interval,206,141,402
+Lifestyle,Referral,8,3,covered,228,134,418
+Lifestyle,Referral,8,3,no record,4,4,10
+Lifestyle,Referral,8,3,outside interval,8,5,16
+Lifestyle,Referral,9,0,covered,6539,5349,16046
+Lifestyle,Referral,9,0,no record,118,98,291
+Lifestyle,Referral,9,0,outside interval,236,187,556
+Lifestyle,Referral,9,1,covered,6539,4876,14571
+Lifestyle,Referral,9,1,no record,118,84,262
+Lifestyle,Referral,9,1,outside interval,236,166,480
+Lifestyle,Referral,9,2,covered,217,145,458
+Lifestyle,Referral,9,2,no record,6,4,13
+Lifestyle,Referral,9,2,outside interval,9,4,16
+Lifestyle,Referral,10,0,covered,6763,5513,16687
+Lifestyle,Referral,10,0,no record,112,94,302
+Lifestyle,Referral,10,0,outside interval,231,191,633
+Lifestyle,Referral,10,1,covered,246,182,525
+Lifestyle,Referral,10,1,no record,1,1,5
+Lifestyle,Referral,10,1,outside interval,8,7,24
+Lifestyle,Referral,11,0,covered,211,182,528
+Lifestyle,Referral,11,0,no record,4,3,12
+Lifestyle,Referral,11,0,outside interval,6,6,20
+Lifestyle,Self-service,0,0,covered,6552,4972,14798
+Lifestyle,Self-service,0,0,no record,101,73,222
+Lifestyle,Self-service,0,0,outside interval,241,180,535
+Lifestyle,Self-service,0,1,covered,6552,4517,13373
+Lifestyle,Self-service,0,1,no record,101,66,201
+Lifestyle,Self-service,0,1,outside interval,241,169,521
+Lifestyle,Self-service,0,2,covered,6552,4052,12271
+Lifestyle,Self-service,0,2,no record,101,57,168
+Lifestyle,Self-service,0,2,outside interval,241,139,430
+Lifestyle,Self-service,0,3,covered,6552,3526,10719
+Lifestyle,Self-service,0,3,no record,101,56,171
+Lifestyle,Self-service,0,3,outside interval,241,143,465
+Lifestyle,Self-service,0,4,covered,6552,3150,9451
+Lifestyle,Self-service,0,4,no record,101,46,158
+Lifestyle,Self-service,0,4,outside interval,241,114,351
+Lifestyle,Self-service,0,5,covered,6552,2601,7854
+Lifestyle,Self-service,0,5,no record,101,32,96
+Lifestyle,Self-service,0,5,outside interval,241,94,300
+Lifestyle,Self-service,1,0,covered,6583,5108,15413
+Lifestyle,Self-service,1,0,no record,119,87,269
+Lifestyle,Self-service,1,0,outside interval,238,170,533
+Lifestyle,Self-service,1,1,covered,6583,4473,13573
+Lifestyle,Self-service,1,1,no record,119,86,252
+Lifestyle,Self-service,1,1,outside interval,238,158,479
+Lifestyle,Self-service,1,2,covered,6583,4039,12191
+Lifestyle,Self-service,1,2,no record,119,75,225
+Lifestyle,Self-service,1,2,outside interval,238,145,450
+Lifestyle,Self-service,1,3,covered,6583,3607,10849
+Lifestyle,Self-service,1,3,no record,119,52,161
+Lifestyle,Self-service,1,3,outside interval,238,134,399
+Lifestyle,Self-service,1,4,covered,6583,3039,9096
+Lifestyle,Self-service,1,4,no record,119,50,156
+Lifestyle,Self-service,1,4,outside interval,238,109,333
+Lifestyle,Self-service,1,5,covered,6583,2613,7824
+Lifestyle,Self-service,1,5,no record,119,47,156
+Lifestyle,Self-service,1,5,outside interval,238,78,228
+Lifestyle,Self-service,2,0,covered,6510,4988,15034
+Lifestyle,Self-service,2,0,no record,119,96,279
+Lifestyle,Self-service,2,0,outside interval,221,170,503
+Lifestyle,Self-service,2,1,covered,6510,4536,13616
+Lifestyle,Self-service,2,1,no record,119,73,215
+Lifestyle,Self-service,2,1,outside interval,221,158,476
+Lifestyle,Self-service,2,2,covered,6510,3993,11950
+Lifestyle,Self-service,2,2,no record,119,70,201
+Lifestyle,Self-service,2,2,outside interval,221,140,451
+Lifestyle,Self-service,2,3,covered,6510,3577,10683
+Lifestyle,Self-service,2,3,no record,119,66,188
+Lifestyle,Self-service,2,3,outside interval,221,115,367
+Lifestyle,Self-service,2,4,covered,6510,3105,9395
+Lifestyle,Self-service,2,4,no record,119,54,170
+Lifestyle,Self-service,2,4,outside interval,221,104,289
+Lifestyle,Self-service,2,5,covered,6510,2590,7810
+Lifestyle,Self-service,2,5,no record,119,47,141
+Lifestyle,Self-service,2,5,outside interval,221,67,181
+Lifestyle,Self-service,3,0,covered,6660,5092,15128
+Lifestyle,Self-service,3,0,no record,116,86,250
+Lifestyle,Self-service,3,0,outside interval,242,180,562
+Lifestyle,Self-service,3,1,covered,6660,4632,13850
+Lifestyle,Self-service,3,1,no record,116,79,231
+Lifestyle,Self-service,3,1,outside interval,242,180,518
+Lifestyle,Self-service,3,2,covered,6660,4101,12374
+Lifestyle,Self-service,3,2,no record,116,66,207
+Lifestyle,Self-service,3,2,outside interval,242,151,459
+Lifestyle,Self-service,3,3,covered,6660,3591,10581
+Lifestyle,Self-service,3,3,no record,116,66,183
+Lifestyle,Self-service,3,3,outside interval,242,124,392
+Lifestyle,Self-service,3,4,covered,6660,3083,9194
+Lifestyle,Self-service,3,4,no record,116,63,193
+Lifestyle,Self-service,3,4,outside interval,242,116,338
+Lifestyle,Self-service,3,5,covered,6660,2594,7865
+Lifestyle,Self-service,3,5,no record,116,39,109
+Lifestyle,Self-service,3,5,outside interval,242,91,261
+Lifestyle,Self-service,4,0,covered,6671,5137,15553
+Lifestyle,Self-service,4,0,no record,106,84,253
+Lifestyle,Self-service,4,0,outside interval,232,188,555
+Lifestyle,Self-service,4,1,covered,6671,4584,13686
+Lifestyle,Self-service,4,1,no record,106,81,245
+Lifestyle,Self-service,4,1,outside interval,232,161,513
+Lifestyle,Self-service,4,2,covered,6671,4143,12376
+Lifestyle,Self-service,4,2,no record,106,71,206
+Lifestyle,Self-service,4,2,outside interval,232,129,389
+Lifestyle,Self-service,4,3,covered,6671,3616,10894
+Lifestyle,Self-service,4,3,no record,106,51,156
+Lifestyle,Self-service,4,3,outside interval,232,118,366
+Lifestyle,Self-service,4,4,covered,6671,3143,9448
+Lifestyle,Self-service,4,4,no record,106,47,154
+Lifestyle,Self-service,4,4,outside interval,232,119,361
+Lifestyle,Self-service,4,5,covered,6671,2669,8011
+Lifestyle,Self-service,4,5,no record,106,42,154
+Lifestyle,Self-service,4,5,outside interval,232,90,286
+Lifestyle,Self-service,5,0,covered,6468,4963,14982
+Lifestyle,Self-service,5,0,no record,136,104,309
+Lifestyle,Self-service,5,0,outside interval,225,165,520
+Lifestyle,Self-service,5,1,covered,6468,4446,13388
+Lifestyle,Self-service,5,1,no record,136,95,297
+Lifestyle,Self-service,5,1,outside interval,225,150,433
+Lifestyle,Self-service,5,2,covered,6468,3946,11730
+Lifestyle,Self-service,5,2,no record,136,87,248
+Lifestyle,Self-service,5,2,outside interval,225,138,422
+Lifestyle,Self-service,5,3,covered,6468,3498,10396
+Lifestyle,Self-service,5,3,no record,136,68,207
+Lifestyle,Self-service,5,3,outside interval,225,123,372
+Lifestyle,Self-service,5,4,covered,6468,3043,9082
+Lifestyle,Self-service,5,4,no record,136,65,204
+Lifestyle,Self-service,5,4,outside interval,225,108,319
+Lifestyle,Self-service,5,5,covered,6468,2565,7622
+Lifestyle,Self-service,5,5,no record,136,44,132
+Lifestyle,Self-service,5,5,outside interval,225,85,237
+Lifestyle,Self-service,6,0,covered,6558,5079,15295
+Lifestyle,Self-service,6,0,no record,120,91,266
+Lifestyle,Self-service,6,0,outside interval,219,171,552
+Lifestyle,Self-service,6,1,covered,6558,4562,13754
+Lifestyle,Self-service,6,1,no record,120,80,237
+Lifestyle,Self-service,6,1,outside interval,219,160,452
+Lifestyle,Self-service,6,2,covered,6558,4025,11983
+Lifestyle,Self-service,6,2,no record,120,71,220
+Lifestyle,Self-service,6,2,outside interval,219,138,432
+Lifestyle,Self-service,6,3,covered,6558,3577,10643
+Lifestyle,Self-service,6,3,no record,120,64,201
+Lifestyle,Self-service,6,3,outside interval,219,130,369
+Lifestyle,Self-service,6,4,covered,6558,3155,9492
+Lifestyle,Self-service,6,4,no record,120,59,166
+Lifestyle,Self-service,6,4,outside interval,219,110,309
+Lifestyle,Self-service,6,5,covered,221,88,281
+Lifestyle,Self-service,6,5,no record,6,2,7
+Lifestyle,Self-service,6,5,outside interval,10,2,8
+Lifestyle,Self-service,7,0,covered,6622,5076,15315
+Lifestyle,Self-service,7,0,no record,140,112,317
+Lifestyle,Self-service,7,0,outside interval,197,147,481
+Lifestyle,Self-service,7,1,covered,6622,4606,13743
+Lifestyle,Self-service,7,1,no record,140,96,285
+Lifestyle,Self-service,7,1,outside interval,197,146,441
+Lifestyle,Self-service,7,2,covered,6622,4110,12401
+Lifestyle,Self-service,7,2,no record,140,90,276
+Lifestyle,Self-service,7,2,outside interval,197,109,305
+Lifestyle,Self-service,7,3,covered,6622,3664,10975
+Lifestyle,Self-service,7,3,no record,140,71,199
+Lifestyle,Self-service,7,3,outside interval,197,101,313
+Lifestyle,Self-service,7,4,covered,206,104,302
+Lifestyle,Self-service,7,4,no record,3,1,3
+Lifestyle,Self-service,7,4,outside interval,5,4,13
+Lifestyle,Self-service,8,0,covered,6572,5044,15129
+Lifestyle,Self-service,8,0,no record,135,112,315
+Lifestyle,Self-service,8,0,outside interval,231,172,506
+Lifestyle,Self-service,8,1,covered,6572,4616,13883
+Lifestyle,Self-service,8,1,no record,135,99,283
+Lifestyle,Self-service,8,1,outside interval,231,155,455
+Lifestyle,Self-service,8,2,covered,6572,4051,12265
+Lifestyle,Self-service,8,2,no record,135,79,215
+Lifestyle,Self-service,8,2,outside interval,231,148,427
+Lifestyle,Self-service,8,3,covered,208,108,324
+Lifestyle,Self-service,8,3,no record,4,3,10
+Lifestyle,Self-service,8,3,outside interval,10,3,6
+Lifestyle,Self-service,9,0,covered,6716,5234,15805
+Lifestyle,Self-service,9,0,no record,123,100,302
+Lifestyle,Self-service,9,0,outside interval,238,175,528
+Lifestyle,Self-service,9,1,covered,6716,4659,14046
+Lifestyle,Self-service,9,1,no record,123,82,241
+Lifestyle,Self-service,9,1,outside interval,238,174,523
+Lifestyle,Self-service,9,2,covered,222,157,457
+Lifestyle,Self-service,9,2,no record,4,3,9
+Lifestyle,Self-service,9,2,outside interval,12,10,33
+Lifestyle,Self-service,10,0,covered,6592,5059,15166
+Lifestyle,Self-service,10,0,no record,107,86,253
+Lifestyle,Self-service,10,0,outside interval,218,159,444
+Lifestyle,Self-service,10,1,covered,219,134,419
+Lifestyle,Self-service,10,1,no record,3,2,3
+Lifestyle,Self-service,10,1,outside interval,7,5,15
+Lifestyle,Self-service,11,0,covered,201,151,446
+Lifestyle,Self-service,11,0,no record,4,3,9
+Lifestyle,Self-service,11,0,outside interval,7,5,16

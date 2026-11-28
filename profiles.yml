@@ -1,0 +1,7 @@
+population_intelligence:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: build/population.duckdb
+      threads: 2

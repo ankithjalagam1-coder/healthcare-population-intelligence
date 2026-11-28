@@ -1,0 +1,51 @@
+{
+  "versions": {
+    "duckdb": "1.5.6",
+    "dbt-core": "1.12.7",
+    "dbt-duckdb": "1.11.1"
+  },
+  "models": {
+    "coverage": 500000,
+    "member_windows": 2131679,
+    "cohort": 1025
+  },
+  "parquet_rows": {
+    "eligibility": 491000,
+    "engagement": 4508957,
+    "enrollment": 500000,
+    "member": 500000,
+    "period": 6
+  },
+  "dbt": [
+    {
+      "unique_id": "model.population_intelligence.coverage",
+      "status": "success",
+      "failures": null,
+      "execution_time": 0.9960012435913086
+    },
+    {
+      "unique_id": "model.population_intelligence.member_windows",
+      "status": "success",
+      "failures": null,
+      "execution_time": 3.1082420349121094
+    },
+    {
+      "unique_id": "test.population_intelligence.unique_member_age",
+      "status": "pass",
+      "failures": 0,
+      "execution_time": 0.5826423168182373
+    },
+    {
+      "unique_id": "model.population_intelligence.cohort",
+      "status": "success",
+      "failures": null,
+      "execution_time": 0.18312692642211914
+    },
+    {
+      "unique_id": "test.population_intelligence.reconcile_reference",
+      "status": "pass",
+      "failures": 0,
+      "execution_time": 0.08588361740112305
+    }
+  ]
+}

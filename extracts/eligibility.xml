@@ -1,0 +1,52 @@
+<extract count="-1" enabled="true" units="records">
+        <connection access_mode="readonly" author-locale="en_US" class="hyper" dbname="Data/Extracts/eligibility.hyper" default-settings="hyper" schema="Extract" sslmode="" tablename="Extract" update-time="11/27/2026 09:54:07 PM" username="tableau_internal_user">
+          <relation name="Extract" table="[Extract].[Extract]" type="table" />
+          <metadata-records>
+            <metadata-record class="column">
+              <remote-name>program</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[program]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>program</remote-alias>
+              <ordinal>0</ordinal>
+              <family>eligibility.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RUS" />
+              <object-id>[eligibility.csv_1256310F9FDC47D38607AC986C341636]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>coverage</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[coverage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>coverage</remote-alias>
+              <ordinal>1</ordinal>
+              <family>eligibility.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RUS" />
+              <object-id>[eligibility.csv_1256310F9FDC47D38607AC986C341636]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>enrollments</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[enrollments]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>enrollments</remote-alias>
+              <ordinal>2</ordinal>
+              <family>eligibility.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[eligibility.csv_1256310F9FDC47D38607AC986C341636]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      

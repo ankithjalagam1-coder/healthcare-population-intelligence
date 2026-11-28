@@ -1,0 +1,3 @@
+The original portfolio code, diagrams and dashboard presentation are attributed to Ankith Jalagam. Copyright retained. External tools and data retain their own licenses.
+
+The clinical aggregates derive from the April 2020 Synthea synthetic CSV sample. Cite Walonoski et al., Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record, JAMIA (2018), DOI 10.1093/jamia/ocx079. Source and sample terms: https://synthetichealth.github.io/downloads.html . Only aggregates accompany this repository. The operational data were generated independently using the included scripts.

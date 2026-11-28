@@ -1,0 +1,9 @@
+{
+  "source_sha256": "4194b18c11eaedcf0d5d5dd448d8ac9661f14381e2ef9f109215dc42266cd38a",
+  "patients": 1171,
+  "adult_baselines": 925,
+  "paired": 40,
+  "without_followup": 885,
+  "invalid_adult_weights": 0,
+  "median_paired_change_kg": 0.0
+}

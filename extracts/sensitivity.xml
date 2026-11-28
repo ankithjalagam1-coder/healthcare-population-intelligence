@@ -1,0 +1,93 @@
+<extract count="-1" enabled="true" units="records">
+        <connection access_mode="readonly" author-locale="en_US" class="hyper" dbname="Data/Extracts/sensitivity.hyper" default-settings="hyper" schema="Extract" sslmode="" tablename="Extract" update-time="11/27/2026 10:10:26 PM" username="tableau_internal_user">
+          <relation name="Extract" table="[Extract].[Extract]" type="table" />
+          <metadata-records>
+            <metadata-record class="column">
+              <remote-name>cutoff</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[cutoff]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cutoff</remote-alias>
+              <ordinal>0</ordinal>
+              <family>sensitivity.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sensitivity.csv_2EA8D8302F424C489EDA4F7FEB58FE30]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>cohort</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[cohort]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cohort</remote-alias>
+              <ordinal>1</ordinal>
+              <family>sensitivity.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RUS" />
+              <object-id>[sensitivity.csv_2EA8D8302F424C489EDA4F7FEB58FE30]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>age</remote-alias>
+              <ordinal>2</ordinal>
+              <family>sensitivity.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sensitivity.csv_2EA8D8302F424C489EDA4F7FEB58FE30]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>denominator</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[denominator]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>denominator</remote-alias>
+              <ordinal>3</ordinal>
+              <family>sensitivity.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sensitivity.csv_2EA8D8302F424C489EDA4F7FEB58FE30]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>numerator</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[numerator]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>numerator</remote-alias>
+              <ordinal>4</ordinal>
+              <family>sensitivity.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>33</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sensitivity.csv_2EA8D8302F424C489EDA4F7FEB58FE30]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>active_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[active_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_pct</remote-alias>
+              <ordinal>5</ordinal>
+              <family>sensitivity.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>33</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[sensitivity.csv_2EA8D8302F424C489EDA4F7FEB58FE30]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      

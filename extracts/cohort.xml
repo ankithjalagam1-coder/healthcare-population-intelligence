@@ -1,0 +1,123 @@
+<extract count="-1" enabled="true" units="records">
+        <connection access_mode="readonly" author-locale="en_US" class="hyper" dbname="Data/Extracts/cohort.hyper" default-settings="hyper" schema="Extract" sslmode="" tablename="Extract" update-time="11/27/2026 09:53:36 PM" username="tableau_internal_user">
+          <relation name="Extract" table="[Extract].[Extract]" type="table" />
+          <metadata-records>
+            <metadata-record class="column">
+              <remote-name>program</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[program]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>program</remote-alias>
+              <ordinal>0</ordinal>
+              <family>cohort.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RUS" />
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>channel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[channel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>channel</remote-alias>
+              <ordinal>1</ordinal>
+              <family>cohort.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RUS" />
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>entry_period</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[entry_period]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>entry_period</remote-alias>
+              <ordinal>2</ordinal>
+              <family>cohort.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>age</remote-alias>
+              <ordinal>3</ordinal>
+              <family>cohort.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>coverage</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[coverage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>coverage</remote-alias>
+              <ordinal>4</ordinal>
+              <family>cohort.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="0" name="LEN_RUS" />
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>mature_members</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[mature_members]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mature_members</remote-alias>
+              <ordinal>5</ordinal>
+              <family>cohort.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>152</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>active_members</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[active_members]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>active_members</remote-alias>
+              <ordinal>6</ordinal>
+              <family>cohort.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>460</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>events</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[events]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>events</remote-alias>
+              <ordinal>7</ordinal>
+              <family>cohort.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>677</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cohort.csv_B65B3023CF7F47D89756CE2F2D4C83E9]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      
